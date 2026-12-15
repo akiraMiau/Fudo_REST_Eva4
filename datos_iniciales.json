@@ -1,0 +1,156 @@
+[
+{
+    "model": "menu.categoriamenu",
+    "pk": 1,
+    "fields": {
+        "nombre": "Hamburguesas",
+        "icono": "🍔",
+        "orden": 1,
+        "activa": true
+    }
+},
+{
+    "model": "menu.categoriamenu",
+    "pk": 2,
+    "fields": {
+        "nombre": "Pizzas",
+        "icono": "🍕",
+        "orden": 2,
+        "activa": true
+    }
+},
+{
+    "model": "menu.categoriamenu",
+    "pk": 3,
+    "fields": {
+        "nombre": "Postres",
+        "icono": "🍰",
+        "orden": 3,
+        "activa": true
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 1,
+    "fields": {
+        "codigo": "PLT-001",
+        "nombre": "Hamburguesa clásica",
+        "descripcion": "Hamburguesa artesanal de carne de vacuno con queso cheddar, lechuga fresca, tomate y salsa de la casa.",
+        "precio": "6990.00",
+        "imagen": "platos/hamburguesa_clasica.jpg",
+        "disponible": true,
+        "es_vegano": false,
+        "categoria": 1
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 2,
+    "fields": {
+        "codigo": "PLT-002",
+        "nombre": "Doble Smash Burger",
+        "descripcion": "Doble hamburguesa smash de vacuno con queso cheddar, cebolla caramelizada, tocino y salsa especial.",
+        "precio": "8990.00",
+        "imagen": "platos/doble_smash_burger.jpg",
+        "disponible": true,
+        "es_vegano": false,
+        "categoria": 1
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 3,
+    "fields": {
+        "codigo": "PLT-003",
+        "nombre": "Hamburguesa vegana",
+        "descripcion": "Hamburguesa de garbanzos y vegetales con palta, lechuga, tomate y salsa vegana en pan sin ingredientes de origen animal.",
+        "precio": "7490.00",
+        "imagen": "platos/hamburguesa_vegana.jpg",
+        "disponible": true,
+        "es_vegano": true,
+        "categoria": 1
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 4,
+    "fields": {
+        "codigo": "PLT-004",
+        "nombre": "Pizza margarita",
+        "descripcion": "Pizza artesanal con salsa de tomate, queso mozzarella y hojas frescas de albahaca.",
+        "precio": "8990.00",
+        "imagen": "platos/pizza_margarita.jpg",
+        "disponible": true,
+        "es_vegano": false,
+        "categoria": 2
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 5,
+    "fields": {
+        "codigo": "PLT-005",
+        "nombre": "Pizza pepperoni",
+        "descripcion": "Pizza de masa artesanal con salsa de tomate, queso mozzarella y láminas de pepperoni.",
+        "precio": "10990.00",
+        "imagen": "platos/pizza_pepperoni.jpg",
+        "disponible": true,
+        "es_vegano": false,
+        "categoria": 2
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 6,
+    "fields": {
+        "codigo": "PLT-006",
+        "nombre": "Pizza vegetariana",
+        "descripcion": "Pizza artesanal con queso mozzarella, champiñones, pimentones, aceitunas y salsa de tomate.",
+        "precio": "9490.00",
+        "imagen": "platos/pizza_vegetariana.jpg",
+        "disponible": true,
+        "es_vegano": false,
+        "categoria": 2
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 7,
+    "fields": {
+        "codigo": "PLT-007",
+        "nombre": "Brownie de chocolate",
+        "descripcion": "Brownie casero de chocolate acompañado de una porción de helado de vainilla.",
+        "precio": "3990.00",
+        "imagen": "platos/brownie_chocolate.jpg",
+        "disponible": true,
+        "es_vegano": false,
+        "categoria": 3
+    }
+},
+{
+    "model": "menu.plato",
+    "pk": 8,
+    "fields": {
+        "codigo": "PLT-008",
+        "nombre": "Cheesecake de frutilla",
+        "descripcion": "Cheesecake cremoso con base de galletas y cobertura artesanal de frutillas.",
+        "precio": "4490.00",
+        "imagen": "platos/cheesecake_frutilla.jpg",
+        "disponible": false,
+        "es_vegano": false,
+        "categoria": 3
+    }
+},
+{
+    "model": "menu.inforestaurante",
+    "pk": 1,
+    "fields": {
+        "nombre_fantasia": "Fudo Urban Kitchen",
+        "direccion": "Av. Perú 450, Osorno, Chile",
+        "telefono_reservas": "+56 9 6967 4567",
+        "horario_atencion": "Lunes a domingo, 12:00 a 22:00 hrs.",
+        "logo": "logos/logo.png",
+        "abierto_ahora": false
+    }
+}
+]

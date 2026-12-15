@@ -1,0 +1,53 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Base de datos local
+db.sqlite3
+db.sqlite3-journal
+db.sqlite3-wal
+db.sqlite3-shm
+*.sqlite3
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos locales con configuracion privada
+iniciar_backend.bat
+local_settings.py
+
+# Archivos estaticos recopilados
+staticfiles/
+
+# Frontend y dependencias de Node.js
+node_modules/
+dist/
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Respaldos y evidencias locales
+respaldos/
+evidencias/
